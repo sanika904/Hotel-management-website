@@ -1,0 +1,78 @@
+.addlisting-page {
+  background: linear-gradient(to bottom right, #ff7e5f, #d763ad);
+  min-height: 100vh;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.addlisting-container {
+  display: flex;
+  gap: 30px;
+  max-width: 1100px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Form Card */
+.addlisting-form-card {
+  flex: 1 1 400px;
+  background: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.addlisting-form-card h2 {
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.booking-form input,
+.booking-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.booking-form textarea {
+  resize: none;
+}
+
+.btn-confirm-booking {
+  width: 100%;
+  background-color: #ff385c;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-confirm-booking:hover {
+  background-color: #e72e4b;
+  transform: scale(1.02);
+}
+
+/* Preview Card */
+.addlisting-preview-card {
+  flex: 1 1 400px;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.addlisting-preview-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  object-fit: cover;
+}

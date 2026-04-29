@@ -1,0 +1,170 @@
+.airbnb-navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  z-index: 1000;
+  padding: 15px 40px;
+  transition: 0.3s;
+}
+
+.shadow-nav {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #ff385c;
+}
+
+.logo-icon {
+  font-size: 28px;
+  margin-right: 5px;
+}
+
+/* CENTER LINKS */
+.nav-center {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-weight: 600;
+  color: black;
+  position: relative;
+}
+
+.nav-link.active {
+  color: #ff385c;
+  border-bottom: 2px solid #ff385c;
+}
+
+/* SEARCH BAR */
+.nav-search {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 8px 10px;
+  border-radius: 40px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.nav-search:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* ACTIVE / FOCUS EFFECT */
+.nav-search:active {
+  transform: scale(0.98);
+}
+
+.search-item {
+  padding: 0 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.light {
+  color: gray;
+}
+
+.divider {
+  width: 1px;
+  height: 20px;
+  background: #ddd;
+}
+
+.search-btn {
+  background: #ff385c;
+  border: none;
+  color: white;
+  padding: 8px 10px;
+  border-radius: 50%;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background: #e61e4d;
+  transform: scale(1.1);
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 20px;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.signup-btn {
+  background: #ff385c;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.profile-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-icon {
+  cursor: pointer;
+}
+
+.dropdown-menu-custom {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0;
+}
+
+.dropdown-menu-custom a,
+.dropdown-menu-custom div {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+}
+
+.dropdown-menu-custom a:hover,
+.dropdown-menu-custom div:hover {
+  background: #f7f7f7;
+}
+
+.logout {
+  color: red;
+}

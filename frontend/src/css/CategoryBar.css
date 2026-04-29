@@ -1,0 +1,13 @@
+.category-bar {
+  margin-top: 100px;
+  display: flex;
+  gap: 30px;
+  padding: 20px 60px;
+  overflow-x: auto;
+}
+
+.category-item {
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}

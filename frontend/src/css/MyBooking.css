@@ -1,0 +1,46 @@
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.confirmed {
+  background: #e6fff2;
+  color: #0f9d58;
+}
+
+.cancelled {
+  background: #ffe6e6;
+  color: #d91e42;
+}
+
+.cancel-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: none;
+  background: #ff385c;
+  color: white;
+  cursor: pointer;
+}
+
+.undo-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: none;
+  background: #111;
+  color: white;
+  cursor: pointer;
+}
+
+.cancelled-card {
+  opacity: 0.7;
+}

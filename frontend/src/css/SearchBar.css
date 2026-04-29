@@ -1,0 +1,32 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 15px 25px;
+  border-radius: 50px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.search-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.search-item input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-btn {
+  background: #ff385c;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+}

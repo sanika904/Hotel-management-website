@@ -1,0 +1,69 @@
+.listing-page {
+  min-height: 100vh;
+  background: #f7f7f7;
+}
+
+.listing-container {
+  display: flex;
+  height: 90vh;
+}
+
+.listing-left {
+  flex: 1;
+  position: sticky;
+  top: 0;
+}
+
+.listing-right {
+  flex: 1;
+  overflow-y: auto;
+  padding: 40px;
+  background: white;
+}
+
+.details-card {
+  max-width: 500px;
+  margin: auto;
+}
+
+.listing-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  height: 350px;
+  object-fit: cover;
+}
+
+.location {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.price {
+  margin-bottom: 15px;
+}
+
+.rating-section {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fafafa;
+  border: 1px solid #eee;
+}
+
+.reserve-btn {
+  display: block;
+  margin-top: 20px;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  background-color: #ff385c;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.reserve-btn:hover {
+  background-color: #e11d48;
+}

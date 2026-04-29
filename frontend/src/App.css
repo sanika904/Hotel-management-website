@@ -1,0 +1,553 @@
+/* Remove default Vite center layout */
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* General Reset */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f7f7;
+}
+
+/* ================= NAVBAR ================= */
+
+
+
+/* Logo */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 22px;
+  color: #FF385C !important;
+  letter-spacing: 1px;
+}
+
+/* Nav Links */
+.custom-link {
+  position: relative;
+  font-weight: 500;
+  color: #333 !important;
+  transition: 0.3s ease;
+}
+
+.custom-link:hover {
+  color: #FF385C !important;
+}
+
+/* Active Nav Link */
+.active-link {
+  color: #FF385C !important;
+  font-weight: 600;
+}
+
+.active-link::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: #FF385C;
+  bottom: 0;
+  left: 0;
+}
+
+/* ================= SEARCH BAR ================= */
+
+.search-bar input {
+  width: 200px;
+  transition: 0.4s ease;
+  border: 1px solid #ddd;
+}
+
+.search-bar input:focus {
+  width: 260px;
+  box-shadow: 0 0 8px rgba(255, 56, 92, 0.4);
+  border-color: #FF385C;
+}
+
+/* ================= PROFILE DROPDOWN ================= */
+
+.profile-dropdown {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 190px;
+  padding: 8px 0;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.profile-dropdown .dropdown-item {
+  padding: 10px 18px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.profile-dropdown .dropdown-item:hover {
+  background-color: #f7f7f7;
+}
+
+/* Logout Red */
+.profile-dropdown .text-danger:hover {
+  background-color: #ffecec;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn-danger {
+  background-color: #FF385C !important;
+  border: none !important;
+}
+
+.btn-danger:hover {
+  background-color: #e31c5f !important;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* ================= LISTING CARD ================= */
+
+.listing-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  background: white;
+}
+
+.listing-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.listing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.listing-card .card-body {
+  padding: 15px;
+}
+
+.listing-card h5 {
+  font-weight: 600;
+}
+
+.price {
+  color: #FF385C;
+  font-weight: bold;
+}
+
+button, .btn {
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+.border {
+  background: #fafafa;
+}
+
+svg {
+  transition: 0.2s;
+}
+
+svg:hover {
+  transform: scale(1.2);
+}
+
+/* ================= FORM PAGE BACKGROUND ================= */
+
+.form-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff385c, #ff9a9e);
+  padding: 20px;
+}
+
+/* ================= FORM CARD ================= */
+
+.form-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* ================= FLOATING INPUT ================= */
+
+.form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+}
+
+.form-group label {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  color: #666;
+  font-size: 14px;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.form-group input:focus + label,
+.form-group input:valid + label,
+.form-group textarea:focus + label,
+.form-group textarea:valid + label {
+  top: -8px;
+  left: 8px;
+  background: #ff385c;
+  color: white;
+  padding: 2px 6px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+/* ================= BUTTON ================= */
+
+.form-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff385c;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.form-btn:hover {
+  background: #ff385c;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* ================= WRAPPER ================= */
+
+.login-wrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.login-left {
+  flex: 0.7;
+  background: linear-gradient(135deg, #ff385c, #ff9a9e);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.login-left h1 {
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.login-left p {
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+/* ================= RIGHT SIDE ================= */
+
+.login-right {
+  flex: 1.4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f9fa;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 50px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* ================= INPUT ================= */
+
+.input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.input-group label {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  background: white;
+  padding: 0 5px;
+  color: #777;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #ff385c;
+}
+
+/* ================= BUTTON ================= */
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: none;
+  background: #ff385c;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #e61e4d;
+  transform: scale(1.05);
+}
+
+/* ================= EXTRA ================= */
+
+.show-pass {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.signup-text {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.signup-text span {
+  color: #ff385c;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+
+  .login-left {
+    display: none;
+  }
+}
+
+.error-text {
+  color: #ff4d4f;
+  font-size: 13px;
+  margin-top: -15px;
+  margin-bottom: 10px;
+}
+
+/* ================= BOOKING PAGE ================= */
+
+.booking-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff385c, #ff9a9e);
+  padding: 40px;
+}
+
+.booking-card {
+  background: white;
+  padding: 50px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.booking-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* Input style already from login */
+.booking-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #ff385c;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.booking-btn:hover {
+  background: #e61e4d;
+  transform: scale(1.05);
+}
+
+.premium-date {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.premium-date:focus {
+  border-color: #ff385c;
+  box-shadow: 0 0 8px rgba(255, 56, 92, 0.4);
+}
+
+/* Calendar popup styling */
+.react-datepicker {
+  border-radius: 16px !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+  border: none !important;
+}
+
+.react-datepicker__header {
+  background-color: #ff385c !important;
+  border-bottom: none !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker-year-header {
+  color: white !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #ff385c !important;
+  border-radius: 50% !important;
+}
+
+.mybooking-wrapper {
+  min-height: 80vh;
+  padding: 60px 80px;
+  background: #f7f7f7;
+}
+
+.booking-heading {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.booking-card {
+  background: white;
+  padding: 30px;
+  width: 450px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  transition: 0.3s;
+}
+
+.booking-card:hover {
+  transform: translateY(-5px);
+}
+
+.cancel-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background: #ff385c;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #e61e4d;
+}
+
+.listing-card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.listing-card:hover {
+  transform: translateY(-6px);                 
+}

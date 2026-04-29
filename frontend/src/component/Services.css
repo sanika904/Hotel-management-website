@@ -1,0 +1,177 @@
+.services-section {
+  padding: 80px 60px;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.services-section h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: white;
+  padding: 40px 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+  font-size: 40px;
+  color: #ff385c;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.search-result {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.search-result span {
+  color: #ff385c;
+}
+
+.service-location {
+  display: block;
+  margin-top: 8px;
+  color: gray;
+  font-size: 13px;
+}
+
+.no-results {
+  margin-top: 20px;
+  font-size: 16px;
+  color: red;
+}
+
+.services-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.services-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 25px;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.hotel-city {
+  color: gray;
+}
+
+.hotel-price {
+  font-weight: bold;
+  color: #ff385c;
+  margin: 10px 0;
+}
+
+.hotel-services ul {
+  padding-left: 15px;
+}
+
+.search-result span {
+  color: #ff385c;
+}
+
+.no-results {
+  color: red;
+  margin-top: 20px;
+}
+
+.services-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.services-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.service-card {
+  background: #fff;
+  width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  text-align: left;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.hotel-city {
+  color: gray;
+  padding: 0 15px;
+}
+
+.hotel-price {
+  font-weight: bold;
+  color: #ff385c;
+  padding: 0 15px;
+}
+
+.hotel-services {
+  padding: 0 15px 15px;
+}
+
+.search-result span {
+  color: #ff385c;
+}
+
+.no-results {
+  color: red;
+  margin-top: 20px;
+}
